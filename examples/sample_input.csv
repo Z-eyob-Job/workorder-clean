@@ -1,0 +1,16 @@
+id,date,address,status,description,tenant_name,phone
+1001,3/15/2024,123 main street apt 4b,Done,Kitchen faucet leaking under sink,John Smith,555-1234
+1002,01/02/2024,456 oak avenue NW,in progress,No heat in unit,Jane Doe,555-2345
+1003,March 5th 2024,789 elm rd. unit #12,pending,,Bob Wilson,555-3456
+1004,2024-13-45,100 pine st,completed,Replace outlet in bedroom,Alice Brown,555-4567
+1005,15-03-2024,200 maple drive  SE,FINISHED,Toilet won't flush - water running constantly,Charlie Davis,555-5678
+1006,4/20/2024,300 birch avenue,assigned,Light switch not working in kitchen,Diana Evans,555-6789
+1007,2024-04-22,400 cedar rd apt 7,open,AC unit making loud noise - needs service,Edward Foster,555-7890
+1008,May 1 2024,500 spruce street,Working,Dishwasher not draining properly,Fiona Garcia,555-8901
+1009,5/15/24,600 willow ave   NW,cancelled,Refrigerator temperature too warm,George Harris,555-9012
+1010,06-15-2024,700 poplar rd. apartment 3,void,Smoke detector beeping - needs battery,Hannah Irving,555-0123
+1011,2024-07-01,800 ash st,new,Roof leak in bathroom ceiling,Ivan Jackson,555-1235
+1012,July 15th 2024,900 hickory avenue,submitted,Window won't close properly - broken latch,Julia Kim,555-2346
+1013,8/1/2024,1000 chestnut   drive,In-Progress,Furnace not igniting - no heat,Kevin Lee,555-3457
+1014,invalid date,1100 walnut street unit 5,Done,Door lock broken - can't secure apartment,Laura Martinez,555-4568
+1015,9/30/2024,1200 P.O. Box 45,closed,General maintenance inspection,Mike Nelson,555-5679
